@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "What is the chemical symbol for water?",
+      "options": ["H2O", "CO2", "O2", "NaCl"],
+      "correct_answer": "H2O"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Jupiter", "Mars", "Saturn"],
+      "correct_answer": "Mars"
+    },
+    {
+      "type": "short-answer",
+      "text": "What is the powerhouse of the cell?",
+      "correct_answer": "mitochondria"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "What is the speed of light in a vacuum?",
+      "options": ["300,000 km/s", "150,000 km/s", "1,000 km/s", "3,000 km/s"],
+      "correct_answer": "300,000 km/s"
+    },
+    {
+      "type": "short-answer",
+      "text": "What is the hardest natural substance on Earth?",
+      "correct_answer": "diamond"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which gas do plants absorb from the atmosphere?",
+      "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Helium"],
+      "correct_answer": "Carbon dioxide"
+    },
+    {
+      "type": "short-answer",
+      "text": "What is the atomic number of carbon?",
+      "correct_answer": "6"
+    }
+  ]
+}

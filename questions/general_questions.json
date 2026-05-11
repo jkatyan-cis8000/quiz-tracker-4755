@@ -1,0 +1,48 @@
+{
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Which is the largest ocean on Earth?",
+      "options": ["Atlantic", "Indian", "Pacific", "Arctic"],
+      "correct_answer": "Pacific"
+    },
+    {
+      "type": "short-answer",
+      "text": "What is the capital of France?",
+      "correct_answer": "Paris"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which country has the largest population?",
+      "options": ["India", "China", "USA", "Russia"],
+      "correct_answer": "India"
+    },
+    {
+      "type": "short-answer",
+      "text": "How many continents are there on Earth?",
+      "correct_answer": "7"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which animal is known as the king of the jungle?",
+      "options": ["Tiger", "Elephant", "Lion", "Giraffe"],
+      "correct_answer": "Lion"
+    },
+    {
+      "type": "short-answer",
+      "text": "What is the currency of Japan?",
+      "correct_answer": "yen"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which is the smallest country in the world?",
+      "options": ["Monaco", "Vatican City", "San Marino", "Liechtenstein"],
+      "correct_answer": "Vatican City"
+    },
+    {
+      "type": "short-answer",
+      "text": "What is the boiling point of water at sea level?",
+      "correct_answer": "100"
+    }
+  ]
+}

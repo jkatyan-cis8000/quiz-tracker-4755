@@ -1,0 +1,43 @@
+{
+  "questions": [
+    {
+      "type": "multiple-choice",
+      "text": "Who was the first President of the United States?",
+      "options": ["Thomas Jefferson", "George Washington", "Abraham Lincoln", "John Adams"],
+      "correct_answer": "George Washington"
+    },
+    {
+      "type": "short-answer",
+      "text": "In which year did World War II end?",
+      "correct_answer": "1945"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Which empire built the Colosseum?",
+      "options": ["Greek", "Roman", "Ottoman", "Egyptian"],
+      "correct_answer": "Roman"
+    },
+    {
+      "type": "short-answer",
+      "text": "Who wrote the Declaration of Independence?",
+      "correct_answer": "Thomas Jefferson"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "The Titanic sank in which year?",
+      "options": ["1905", "1912", "1920", "1935"],
+      "correct_answer": "1912"
+    },
+    {
+      "type": "short-answer",
+      "text": "What ancient civilization built the pyramids?",
+      "correct_answer": "Egyptian"
+    },
+    {
+      "type": "multiple-choice",
+      "text": "Who was the first woman to fly solo across the Atlantic?",
+      "options": ["Bessie Coleman", "Amelia Earhart", "Sally Ride", "Valentina Tereshkova"],
+      "correct_answer": "Amelia Earhart"
+    }
+  ]
+}
